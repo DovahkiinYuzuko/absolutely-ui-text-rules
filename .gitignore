@@ -1,0 +1,8 @@
+# project:absolutely-ui-text-rules
+*
+!.gitignore
+# ---AUTO-Generated---
+# .gitignores/!root.gitignore
+!SKILL.md
+!README.md
+!LICENSE.MIT
